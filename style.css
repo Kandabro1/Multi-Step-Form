@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: url(resources/blur-radial.png);
+    background-repeat: no-repeat;
+    background-position: 35% 0%; 
+    background-color: #121826;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    padding: 30px 35px;
+    border-radius: 10px;
+    width: auto;
+    border: 1px solid transparent;
+    border-image: linear-gradient(
+        120deg,
+        rgba(229, 231, 235, 0.5) 0.05%,
+        rgba(229, 231, 235, 0) 25.05%
+    );
+    border-image-slice: 1;
+    background-color: #212936;
+}
+
+.input-group{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.t1{
+    color: #E5E7EB;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+label{
+    color: #A1A1A9;
+    font-size: 12px;
+}
+
+input{
+    padding: 12px 17px;
+    border-radius: 10px;
+    background-color: transparent;
+    border: 1.5px solid #4D5562;
+    color: #fff;
+    width: 400px;
+    margin-top: 5px;
+}
+
+.d1{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+input::placeholder {
+    color: #A1A1A9;
+    font-size: 14px;
+}
+
+.continue{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn{
+    width: 120px;
+    color: #E5E7EB;
+    border: 1px solid transparent;
+    background: linear-gradient(180deg, #845eee 0%, #652cd1 100%);
+    padding: 12px 17px;
+    border-radius: 20px;
+}
+
+.counter{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.step-text{
+    color: #A1A1A9;
+    font-size: 12px;
+}
+
+.option{
+    background: #394150;
+    padding: 12px 17px;
+    margin: 2px 0;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 14px;
+    color: #A1A1A9;
+    border: 1px solid #4D5562;
+}
+
+.selected{
+    background: #5425AF;
+    border: 1px solid #845EEE;
+}
+
+.step3{
+    font-size: 16px;
+    width: 400px;
+    line-height: 1.5rem;
+}
+
+.step3 div p{
+    color: #A1A1A9;
+}
+
+.step3 div p span{
+    color: #E5E7EB;
+    font-weight: 500;
+}
+
+ul{
+    position: relative;
+    left: 24px;
+    color: #E5E7EB;
+    font-weight: 500;
+}
+
+
+.dots-container {
+            display: flex;
+            gap: 10px;
+        }
+
+        .dot {
+            width: 12px;
+            height: 12px;
+            background-color: #334155; /* Gris foncé pour inactif */
+            border-radius: 50%;
+            transition: all 0.3s ease;
+        }
+
+        /* Style du point actif */
+        .dot.active {
+            background-color: #7c3aed; /* Violet */
+            box-shadow: 0 0 10px #7c3aed, 0 0 20px rgba(124, 58, 237, 0.4);
+            transform: scale(1.2);
+        }
+
+.step2, .step3{
+    display: none;
+}
