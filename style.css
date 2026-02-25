@@ -161,3 +161,24 @@ ul{
 .step2, .step3{
     display: none;
 }
+
+@media (max-width: 412px) {
+    .container {
+        width: auto;
+    }
+
+    input {
+        width: 100%;
+    }
+    .step2 {
+        width: 100%;
+    }
+
+    .option {
+        width: 100%;
+    }
+
+    .step3 {
+        width: 100%;
+    }
+}

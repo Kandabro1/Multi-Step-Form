@@ -33,15 +33,15 @@
         // Validation pour la première étape (où se trouvent le nom et l'e-mail)
         if (currentStep === 1) {
             if (nameInput.value.trim() === '') {
-                errorMessage.textContent = 'Veuillez entrer votre nom.';
+                alert('Veuillez entrer votre nom.');
                 return;
             }
             if (emailInput.value.trim() === '') {
-                errorMessage.textContent = 'Veuillez entrer votre adresse e-mail.';
+                alert('Veuillez entrer votre adresse e-mail.');
                 return;
             }
             if (!isValidEmail(emailInput.value.trim())) {
-                errorMessage.textContent = 'Veuillez entrer une adresse e-mail valide.';
+                alert('Veuillez entrer une adresse e-mail valide.');
                 return;
             }
         }
